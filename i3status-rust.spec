@@ -1,7 +1,7 @@
 %define debug_package %nil
 Name:           i3status-rust
-Version:	0.14.3
-Release:	2
+Version:        0.36.1
+Release:        1
 Summary:        Feature-rich and resource-friendly replacement for i3status, written in Rust
 
 # Upstream license specification: GPLv3
@@ -34,6 +34,7 @@ compatible with sway.
 #% cargo_generate_buildrequires
 
 %build
+export CARGO_PROFILE_RPM_INHERITS=release
 #cargo build --release
 %cargo_build
 
